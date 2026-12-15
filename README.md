@@ -1,4 +1,4 @@
-=====================================================================================
+
  DATABASE SYSTEMS - PRACTICAL LAB PROJECT
  Group        : Khaliha Ala Allah
  Project      : Student Complaint Management System
